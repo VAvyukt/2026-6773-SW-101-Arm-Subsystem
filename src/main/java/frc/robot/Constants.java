@@ -20,6 +20,9 @@ public final class Constants {
     public static final int ARM_MOTOR_ID = 42;
     public static final int ARM_MOTOR_STATOR_CURRENT_LIMIT = 60;
     public static final int ARM_MOTOR_SUPPLY_CURRENT_LIMIT = 50;
+    public static final int ARM_MOTOR_KP = 25;
+    public static final int ARM_MOTOR_KI = 0;
+    public static final int ARM_MOTOR_KD = 0;
 
 
 }

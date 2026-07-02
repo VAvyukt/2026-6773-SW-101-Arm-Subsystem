@@ -8,6 +8,10 @@ import frc.robot.Constants;
 import static frc.robot.Constants.ArmConstants.ARM_MOTOR_ID;
 import static frc.robot.Constants.ArmConstants.ARM_MOTOR_STATOR_CURRENT_LIMIT;
 import static frc.robot.Constants.ArmConstants.ARM_MOTOR_SUPPLY_CURRENT_LIMIT;
+import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KD;
+import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KI;
+import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KP;
+import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KD;
 
 import com.ctre.phoenix6.CANBus;
 import com.ctre.phoenix6.configs.Slot0Configs;
@@ -33,13 +37,13 @@ public class ArmSubsystem extends SubsystemBase {
     armConfig.CurrentLimits.StatorCurrentLimit = ARM_MOTOR_STATOR_CURRENT_LIMIT;
     armConfig.CurrentLimits.StatorCurrentLimitEnable = true;
     armConfig.MotorOutput.NeutralMode = NeutralModeValue.Brake;
-    armConfig.Feedback.SensorToMechanismRatio = 24.0; 
+    armConfig.Feedback.SensorToMechanismRatio = 24.0;
 
 
     var slot0Configs = new Slot0Configs();
-    slot0Configs.kP = 25;
-    slot0Configs.kI = 0;
-    slot0Configs.kD = 0;
+    slot0Configs.kP = ARM_MOTOR_KP;
+    slot0Configs.kI = ARM_MOTOR_KI;
+    slot0Configs.kD = ARM_MOTOR_KD;
 
     armMotor.getConfigurator().apply(armConfig);
     armMotor.getConfigurator().apply(slot0Configs);
