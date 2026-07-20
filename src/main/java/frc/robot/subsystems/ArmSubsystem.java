@@ -3,15 +3,7 @@
 // the WPILib BSD license file in the root directory of this project.
 
 package frc.robot.subsystems;
-
-import frc.robot.Constants;
-import static frc.robot.Constants.ArmConstants.ARM_MOTOR_ID;
-import static frc.robot.Constants.ArmConstants.ARM_MOTOR_STATOR_CURRENT_LIMIT;
-import static frc.robot.Constants.ArmConstants.ARM_MOTOR_SUPPLY_CURRENT_LIMIT;
-import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KD;
-import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KI;
-import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KP;
-import static frc.robot.Constants.ArmConstants.ARM_MOTOR_KD;
+import static frc.robot.Constants.ArmConstants.*;
 
 import com.ctre.phoenix6.CANBus;
 import com.ctre.phoenix6.configs.Slot0Configs;
